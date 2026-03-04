@@ -1,0 +1,322 @@
+Restaurant: Biryani Bliss
+Order Time: Wed Apr 30 00:40:52 2025
+Customer: Kumar
+Status: Delivered
+Delivery Time: Wed Apr 30 00:43:43 2025
+
+Total Amount: Rs.490
+Items:
+- Veg Biryani x2 (Rs.120 each)
+- Mutton Kebab x1 (Rs.250 each)
+========================================
+Restaurant: Spicy Eats
+Order Time: Wed Apr 30 20:25:24 2025
+Customer: Sri
+Status: Delivered
+Delivery Time: Wed Apr 30 20:30:40 2025
+
+Total Amount: Rs.700
+Items:
+- Chicken Hot and Sour Soup x2 (Rs.160 each)
+- Prawn Hakka Noodles x1 (Rs.200 each)
+- Egg Manchurian x1 (Rs.180 each)
+========================================
+Restaurant: Spicy Eats
+Order Time: Wed Apr 30 23:19:08 2025
+Customer: Bala
+Status: Delivered
+Delivery Time: Wed Apr 30 23:22:06 2025
+
+Total Amount: Rs.560
+Items:
+- Egg Manchurian x2 (Rs.180 each)
+- Prawn Hakka Noodles x1 (Rs.200 each)
+========================================
+Restaurant: Spicy Eats
+Order Time: Thu May 01 00:05:27 2025
+Customer: Balanithya
+Status: Delivered
+Delivery Time: Thu May 01 00:06:51 2025
+
+Total Amount: Rs.350
+Items:
+- Chicken Noodles x2 (Rs.120 each)
+- Butter Chicken x1 (Rs.110 each)
+========================================
+Restaurant: spicy eats
+Order Time: Thu May 01 14:50:41 2025
+Customer: Nithya
+Status: Delivered
+Delivery Time: Thu May 01 14:53:08 2025
+
+Total Amount: Rs.740
+Items:
+- Chicken Noodles x2 (Rs.180 each)
+- Mushroom Soup x1 (Rs.100 each)
+- Chicken Gravy x2 (Rs.140 each)
+========================================
+Restaurant: Spicy Eats
+Order Time: Fri May 02 17:01:25 2025
+Customer: Viji
+Status: Delivered
+Delivery Time: Fri May 02 17:03:04 2025
+
+Total Amount: Rs.520
+Items:
+- Chicken Noodles x2 (Rs.180 each)
+- Paneer Hakka Noodles x1 (Rs.160 each)
+========================================
+Restaurant: spicy eats
+Order Time: Sun May 04 02:00:39 2025
+Customer: Nithi
+Status: Delivered
+Delivery Time: Sun May 04 02:04:36 2025
+
+Total Amount: Rs.750
+Items:
+- Chicken Noodles x2 (Rs.180 each)
+- Chicken Gravy x2 (Rs.140 each)
+- Rose Milkshake x1 (Rs.110 each)
+========================================
+Restaurant: spicy eats
+Order Time: Sun May 04 02:19:31 2025
+Customer: Kartheesan
+Status: Delivered
+Delivery Time: Sun May 04 02:22:10 2025
+
+Total Amount: Rs.210
+Items:
+- Chicken Gravy x1 (Rs.140 each)
+- Mumbai Shake x1 (Rs.70 each)
+========================================
+Restaurant: biryani bliss
+Order Time: Sun May 04 10:42:02 2025
+Customer: Siva
+Status: Delivered
+Delivery Time: Sun May 04 10:43:44 2025
+
+Total Amount: Rs.798
+Items:
+- Paneer Malai Tikka x2 (Rs.199 each)
+- Tandoori Chicken x1 (Rs.400 each)
+========================================
+Restaurant: spicy eats
+Order Time: Sun May 04 12:11:07 2025
+Customer: Sutha
+Status: Delivered
+Delivery Time: Sun May 04 12:14:34 2025
+
+Total Amount: Rs.860
+Items:
+- Mushroom Soup x1 (Rs.100 each)
+- Chicken Gravy x2 (Rs.140 each)
+- Paneer Hakka Noodles x2 (Rs.160 each)
+- Paneer 65 x1 (Rs.160 each)
+========================================
+Restaurant: spicy eats
+Order Time: Sun May 04 14:44:57 2025
+Customer: Vanaja
+Status: Delivered
+Delivery Time: Sun May 04 14:47:37 2025
+
+Total Amount: Rs.620
+Items:
+- Chicken gravy x2 (Rs.140 each)
+- Paneer Hakka Noodles x1 (Rs.180 each)
+- Rose Milkshake x2 (Rs.80 each)
+========================================
+Restaurant: spicy eats
+Order Time: Sun May 04 14:44:57 2025
+Customer: Vanaja
+Status: Delivered
+Delivery Time: Sun May 04 14:47:37 2025
+
+Total Amount: Rs.620
+Items:
+- Chicken gravy x2 (Rs.140 each)
+- Paneer Hakka Noodles x1 (Rs.180 each)
+- Rose Milkshake x2 (Rs.80 each)
+========================================
+Restaurant: spicy eats
+Order Time: Sun May 04 15:36:45 2025
+Customer: Amutha
+Status: Delivered
+Delivery Time: Sun May 04 15:38:30 2025
+
+Total Amount: Rs.500
+Items:
+- Chicken Noodles x2 (Rs.180 each)
+- Rose Milkshake x2 (Rs.70 each)
+========================================
+Restaurant: spicy eats
+Order Time: Sun May 04 15:36:45 2025
+Customer: Amutha
+Status: Delivered
+Delivery Time: Sun May 04 15:38:30 2025
+
+Total Amount: Rs.500
+Items:
+- Chicken Noodles x2 (Rs.180 each)
+- Rose Milkshake x2 (Rs.70 each)
+========================================
+Restaurant: biryani bliss
+Order Time: Sun May 04 19:15:28 2025
+Customer: Abi
+Status: Delivered
+Delivery Time: Sun May 04 19:22:00 2025
+
+Total Amount: Rs.1148
+Items:
+- Paneer Malai Tikka x2 (Rs.199 each)
+- Mutton Kebab x3 (Rs.250 each)
+========================================
+Restaurant: biryani bliss
+Order Time: Sun May 04 19:15:28 2025
+Customer: Abi
+Status: Delivered
+Delivery Time: Sun May 04 19:22:00 2025
+
+Total Amount: Rs.1148
+Items:
+- Paneer Malai Tikka x2 (Rs.199 each)
+- Mutton Kebab x3 (Rs.250 each)
+========================================
+Restaurant: biryani bliss
+Order Time: Sun May 04 19:47:26 2025
+Customer: Bala
+Status: Delivered
+Delivery Time: Sun May 04 19:48:43 2025
+
+Total Amount: Rs.1090
+Items:
+- Bliss Combo x1 (Rs.1090 each)
+========================================
+Restaurant: biryani bliss
+Order Time: Sun May 04 19:47:26 2025
+Customer: Bala
+Status: Delivered
+Delivery Time: Sun May 04 19:48:43 2025
+
+Total Amount: Rs.1090
+Items:
+- Bliss Combo x1 (Rs.1090 each)
+========================================
+Restaurant: biryani bliss
+Order Time: Sun May 04 22:24:25 2025
+Customer: Aswita
+Status: Delivered
+Delivery Time: Sun May 04 22:25:58 2025
+
+Total Amount: Rs.470
+Items:
+- Tandoori Chicken x1 (Rs.400 each)
+- Orange x1 (Rs.70 each)
+========================================
+Restaurant: biryani bliss
+Order Time: Sun May 04 22:24:25 2025
+Customer: Aswita
+Status: Delivered
+Delivery Time: Sun May 04 22:25:58 2025
+
+Total Amount: Rs.470
+Items:
+- Tandoori Chicken x1 (Rs.400 each)
+- Orange x1 (Rs.70 each)
+========================================
+Restaurant: annapoorna
+Order Time: Sun May 04 23:13:30 2025
+Customer: Karthik
+Status: Delivered
+Delivery Time: Sun May 04 23:16:35 2025
+
+Total Amount: Rs.570
+Items:
+- South Meals x2 (Rs.190 each)
+- Chilli Dosa x1 (Rs.190 each)
+========================================
+Restaurant: annapoorna
+Order Time: Mon May 05 01:29:32 2025
+Customer: Kartheesh
+Status: Delivered
+Delivery Time: Mon May 05 01:30:25 2025
+
+Total Amount: Rs.170
+Items:
+- Idly x2 (Rs.25 each)
+- Chilli dosa x1 (Rs.120 each)
+========================================
+Restaurant: annapoorna
+Order Time: Mon May 05 01:29:32 2025
+Customer: Kartheesh
+Status: Delivered
+Delivery Time: Mon May 05 01:30:25 2025
+
+Total Amount: Rs.170
+Items:
+- Idly x2 (Rs.25 each)
+- Chilli dosa x1 (Rs.120 each)
+========================================
+Restaurant: annapoorna
+Order Time: Fri May 09 17:30:22 2025
+Customer: Rohitha
+Status: Delivered
+Delivery Time: Fri May 09 17:31:33 2025
+
+Total Amount: Rs.420
+Items:
+- Veg Pulao x1 (Rs.120 each)
+- Mushroom pepper fry x2 (Rs.150 each)
+========================================
+Restaurant: spicy eats
+Order Time: Sat May 10 05:27:07 2025
+Customer: Selvi
+Status: Delivered
+Delivery Time: Sat May 10 05:32:25 2025
+
+Total Amount: Rs.460
+Items:
+- Rose Milkshake x2 (Rs.70 each)
+- Paneer 65 x4 (Rs.80 each)
+========================================
+Restaurant: biryani bliss
+Order Time: Sun May 11 14:38:06 2025
+Customer: Tharani
+Status: Delivered
+Delivery Time: Sun May 11 14:39:46 2025
+
+Total Amount: Rs.280
+Items:
+- Egg hakka Noodles x2 (Rs.70 each)
+- Chicken Manchurian  x1 (Rs.140 each)
+========================================
+Restaurant: biryani bliss
+Order Time: Sun May 11 16:37:56 2025
+Customer: Saranya@06
+Status: Delivered
+Delivery Time: Sun May 11 16:39:38 2025
+
+Total Amount: Rs.1020
+Items:
+- Panner tikka biryani x1 (Rs.120 each)
+- Bliss Combo x1 (Rs.900 each)
+========================================
+Restaurant: biryani bliss
+Order Time: Sun May 11 19:03:33 2025
+Customer: Lakshmi
+Status: Delivered
+Delivery Time: Sun May 11 19:05:01 2025
+
+Total Amount: Rs.900
+Items:
+- Bliss Combo x1 (Rs.900 each)
+========================================
+Restaurant: biryani bliss
+Order Time: Tue May 20 18:24:56 2025
+Customer: Kartheesan
+Status: Delivered
+Delivery Time: Tue May 20 18:33:46 2025
+
+Total Amount: Rs.370
+Items:
+- Bliss Combo x1 (Rs.370 each)
+========================================

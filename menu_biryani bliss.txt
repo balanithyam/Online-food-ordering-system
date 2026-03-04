@@ -1,0 +1,42 @@
+
+Restaurant: ===================================================================
+Categories: -- MENU for biryani bliss ---,Gravy,Veg starters,Non veg starters,Combos,Biryani,Breads
+----------------------------------------
+---
+Type: Regular
+Name: Chicken gravy
+Description: A gravy with tasty chicken pieces
+Price: 100
+Available: Yes
+Category: Gravy
+PrepTime: 25
+Stock: 18
+---
+Type: Regular
+Name: Paratta
+Description: A crispy layer paratta
+Price: 80
+Available: Yes
+Category: Breads
+PrepTime: 24
+Stock: 20
+---
+Type: Regular
+Name: Chicken Manchurian
+Description: A tasty chicken in manchurian style
+Price: 140
+Available: Yes
+Category: Gravy
+PrepTime: 24
+Stock: 20
+---
+Type: Special
+Name: Mutton Dum biryani
+Description: A tasty aromatic mutton biryani
+Price: 180
+Available: Yes
+Category: Biryani
+PrepTime: 40
+Stock: 22
+Extra Info: Tasty
+========================================

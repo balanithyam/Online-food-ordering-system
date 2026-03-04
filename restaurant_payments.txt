@@ -1,0 +1,15 @@
+Siva|biryani bliss|798.00
+Sutha|spicy eats|860.00
+Vanaja|spicy eats|620.00
+Amutha|spicy eats|500.00
+Abi|biryani bliss|1148.00
+Bala|biryani bliss|1090.00
+Aswita|biryani bliss|470.00
+Karthik|annapoorna|570.00
+Kartheesh|annapoorna|170.00
+Rohitha|annapoorna|420.00
+Selvi|spicy eats|460.00
+Tharani|biryani bliss|280.00
+Saranya@06|biryani bliss|1020.00
+Lakshmi|biryani bliss|900.00
+Kartheesan|biryani bliss|370.00

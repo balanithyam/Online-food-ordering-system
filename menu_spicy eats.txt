@@ -1,0 +1,88 @@
+Restaurant: spicy eats
+Categories: Noodles,Milkshake,Veg Starters,Indian Combo Meal
+----------------------------------------
+---
+Type: Regular
+Name: Paneer Hakka Noodles
+Description:     A spicy and tasty noodles with cubes with paneer
+Price: 140
+Available: No
+Category:     Noodles
+PrepTime: 25
+Stock: 32
+---
+Type: Special
+Name: Chicken Noodles
+Description:     A tasty noodles of chicken pieces
+Price: 180
+Available: No
+Category:     Noodles
+PrepTime: 25
+Stock: 33
+Extra Info: Native
+---
+Type: Regular
+Name: Rose Milkshake
+Description:     A rose milk with tasty 
+Price: 70
+Available: No
+Category:     Milkshake
+PrepTime: 15
+Stock: 28
+---
+Type: Special
+Name: Mumbai Shake
+Description:     A custard apple sweety shake
+Price: 110
+Available: No
+Category:     Milkshake
+PrepTime: 20
+Stock: 28
+Extra Info: Tasty
+---
+Type: Regular
+Name: Veg Pasta
+Description:     Soft and chewy tasty pasta with veggies 
+Price: 120
+Available: No
+Category:     Veg Starters
+PrepTime: 25
+Stock: 28
+---
+Type: Combo
+Name: Family Combo
+Description:    A food for 4 members
+Price: 470
+Available: No
+Category:    Indian Combo Meal
+PrepTime: 60
+Stock: 39
+Combo Items: 
+---
+Type: Regular
+Name: Paneer 65
+Description:   A crispy and tasty paneer
+Price: 80
+Available: No
+Category:   Veg Starters
+PrepTime: 30
+Stock: 25
+---
+Type: Regular
+Name: 1
+Description:   Crispy fingers taste
+Price: 40
+Available: No
+Category:   Indian Combo Meal
+PrepTime: 20
+Stock: 32
+---
+Type: Regular
+Name: Egg Masala
+Description: A spicy and tasty egg masala
+Price: 100
+Available: Yes
+Category: Veg Starters
+PrepTime: 20
+Stock: 15
+========================================

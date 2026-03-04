@@ -1,0 +1,61 @@
+Restaurant: annapoorna
+Categories: Breakfast,Lunch and Pulao,Family Combo
+----------------------------------------
+---
+Type: Regular
+Name: Idly
+Description:  A batter in a steamed pot
+Price: 25
+Available: Yes
+Category:  Breakfast
+PrepTime: 20
+Stock: 30
+---
+Type: Special
+Name: Chilli dosa
+Description:  A dosa with spices
+Price: 120
+Available: Yes
+Category:  Breakfast
+PrepTime: 20
+Stock: 26
+Extra Info: Tasty
+---
+Type: Regular
+Name: Veg Pulao
+Description:  A mixed veggies in rice
+Price: 120
+Available: Yes
+Category:  Lunch and Pulao
+PrepTime: 40
+Stock: 27
+---
+Type: Special
+Name: Mushroom pepper fry
+Description:  A fry of mushroom pepper
+Price: 150
+Available: Yes
+Category:  Lunch and Pulao
+PrepTime: 25
+Stock: 28
+Extra Info: Crisp
+---
+Type: Combo
+Name: Lunch Combo meal
+Description:  A lunch for a fam
+Price: 260
+Available: Yes
+Category:  Family Combo
+PrepTime: 50
+Stock: 28
+Combo Items: 
+---
+Type: Regular
+Name: Mini Vada
+Description:  A crispy round vada
+Price: 20
+Available: Yes
+Category:  Breakfast
+PrepTime: 25
+Stock: 37
+========================================

@@ -1,0 +1,28 @@
+# depslib dependency file v1.0
+1747668199 source:c:\users\nithya\desktop\new folder (2)\online food ordering system - 4\main.cpp
+	<iostream>
+	<vector>
+	<fstream>
+	<ctime>
+	<exception>
+	<map>
+	<cctype>
+	<sstream>
+	<algorithm>
+	<iomanip>
+	<unordered_set>
+	<limits>
+
+1747859762 source:c:\users\nithya\onedrive\desktop\new folder (2)\online food ordering system - 4\main.cpp
+	<iostream>
+	<vector>
+	<fstream>
+	<ctime>
+	<exception>
+	<map>
+	<cctype>
+	<sstream>
+	<algorithm>
+	<iomanip>
+	<unordered_set>
+
